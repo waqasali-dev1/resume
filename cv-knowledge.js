@@ -21,7 +21,7 @@ Work preference: Based in Riyadh; open to Riyadh / GCC hybrid / remote; availabl
 Status: Open to work
 
 === SUMMARY ===
-8+ years shipping production systems.
+9+ years shipping production systems.
 Backend engineer across fintech, logistics, e-commerce, education security (edtech), and government infrastructure.
 Currently core backend engineer on Senaei, a national industrial platform for the Saudi Ministry of Industry & Mineral Resources (MIM).
 Also founder and engineer of GoFit, his own fitness and nutrition product, live on Google Play and the web.
