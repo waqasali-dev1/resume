@@ -12,9 +12,10 @@ Name: Waqas Ali
 Title: Senior Software Engineer / Backend Systems Engineer
 Location: Riyadh, Saudi Arabia
 Email: wa797789@gmail.com
-Phone: +966 56 063 5147
+Phone / WhatsApp: +966 57 014 2279
 LinkedIn: https://www.linkedin.com/in/waqas-ali-163a3816b/
 Site: https://waqasali-dev1.github.io/resume/
+Own product: GoFit — fitness and nutrition app (personalized training plans, calorie and meal targets, progress tracking). Live on Google Play: https://play.google.com/store/apps/details?id=com.gofitgym and on the web: https://waqasali-dev1.github.io/GoFit/
 Open to: Senior Backend, Platform Engineer, Engineering Lead roles
 Work preference: Based in Riyadh; open to Riyadh / GCC hybrid / remote; available for conversations
 Status: Open to work
@@ -23,6 +24,7 @@ Status: Open to work
 8+ years shipping production systems.
 Backend engineer across fintech, logistics, e-commerce, education security (edtech), and government infrastructure.
 Currently core backend engineer on Senaei, a national industrial platform for the Saudi Ministry of Industry & Mineral Resources (MIM).
+Also founder and engineer of GoFit, his own fitness and nutrition product, live on Google Play and the web.
 Owns systems end-to-end: architecture, API integrations, database optimization, deployments, monitoring, and incident response.
 Languages/frameworks strength: JavaScript, PHP, Go; deep experience in Laravel, Node.js, Vue.js, Angular; also Magento and WordPress.
 Leadership: led 52 engineers across 7 parallel projects as an engineering team lead (architecture, mentoring, delivery).
@@ -47,6 +49,7 @@ Leadership: led 52 engineers across 7 parallel projects as an engineering team l
    Promoted through every rung on performance and mentoring track record.
 
 === SELECTED WORK / CASE STUDIES ===
+- GoFit (own product, 2026–present): fitness and nutrition app. Web: https://waqasali-dev1.github.io/GoFit/ · Google Play: https://play.google.com/store/apps/details?id=com.gofitgym . Setup quiz, personalized workouts, calorie and meal targets, logging, progress, cross-device sync, offline use, optional Health Connect. No ads; data is not sold.
 - Senaei: national industrial platform; Laravel backend, APIs, MySQL, production ops for Saudi MIM.
 - Securly: education security SaaS; Go/Node/Laravel, Jenkins, AWS.
 - Multi-project delivery at Cooperative Computing: leadership + architecture across 7 projects / 52 engineers.
@@ -77,7 +80,7 @@ Waqas is available for freelance work alongside his full-time role: fixed-scope 
 If a visitor wants to hire him or discuss a project, point them to the "Hire me" button (opens a short project-inquiry popup) or the main contact form — both go to the same place.
 
 === HOW VISITORS CAN REACH HIM ===
-Prefer the on-page contact form, the "Hire me" popup, email wa797789@gmail.com, phone +966 56 063 5147, or LinkedIn.
+Prefer the on-page contact form, the "Hire me" popup, email wa797789@gmail.com, WhatsApp +966 57 014 2279, or LinkedIn.
 PDF CV is downloadable from the site (Download CV button).
 
 === SITE FEATURES (mention only if asked) ===

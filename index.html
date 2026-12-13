@@ -55,14 +55,16 @@
   "url": "https://waqasali-dev1.github.io/resume/",
   "image": "https://waqasali-dev1.github.io/resume/waqas.png",
   "email": "mailto:wa797789@gmail.com",
-  "telephone": "+966560635147",
+  "telephone": "+966570142279",
   "address": {
     "@type": "PostalAddress",
     "addressLocality": "Riyadh",
     "addressCountry": "SA"
   },
   "sameAs": [
-    "https://www.linkedin.com/in/waqas-ali-163a3816b/"
+    "https://www.linkedin.com/in/waqas-ali-163a3816b/",
+    "https://play.google.com/store/apps/details?id=com.gofitgym",
+    "https://waqasali-dev1.github.io/GoFit/"
   ],
   "knowsAbout": ["Backend Architecture", "API Design", "Laravel", "Node.js", "Go", "JavaScript", "PHP", "Production Operations", "Team Leadership"]
 }
@@ -748,6 +750,24 @@
   }
   .summary-body p + p{margin-top:20px;}
   .summary-body .glow{color:var(--bp-line-bright);}
+  .summary-body a,
+  .node-desc a,
+  .node-outcomes a,
+  .case-links a{
+    color:var(--bp-line-bright);
+    text-underline-offset:3px;
+  }
+  .case-links{
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px 16px;
+    margin-top:4px;
+  }
+  .case-links a{
+    font-family:'IBM Plex Mono', monospace;
+    font-size:12px;
+    letter-spacing:.06em;
+  }
 
   .stat-row{
     display:grid;
@@ -2008,6 +2028,11 @@
             Has also led from the front — running 52 engineers across 7 parallel projects as an
             engineering team lead, owning architecture decisions, mentoring, and delivery.
           </p>
+          <p data-anim="fade-up">
+            Ships his own product too: <span class="glow">GoFit</span>, a fitness and nutrition app
+            live on <a href="https://play.google.com/store/apps/details?id=com.gofitgym" target="_blank" rel="noopener">Google Play</a>
+            and on the <a href="https://waqasali-dev1.github.io/GoFit/" target="_blank" rel="noopener">web</a>.
+          </p>
         </div>
       </div>
 
@@ -2093,6 +2118,26 @@
             <li>Partners with product, QA, DevOps, and government stakeholders to hit production SLAs</li>
           </ul>
         </article>
+
+        <article class="node live gofit" data-anim="node">
+          <span class="node-dot"></span>
+          <div class="node-head">
+            <span class="node-company">GoFit</span>
+            <span class="node-tag">Own product — Live</span>
+          </div>
+          <p class="node-role">Founder &amp; Engineer</p>
+          <p class="node-period">Riyadh, Saudi Arabia · 2026 – Present</p>
+          <p class="node-desc">
+            Designed and shipped <b>GoFit</b>, a fitness and nutrition app: personalized training plans,
+            calorie and meal targets, and progress tracking. Live on Google Play and as a web app, with
+            account sync, offline use, and optional health-platform data.
+          </p>
+          <ul class="node-outcomes">
+            <li>End-to-end product: quiz → training plan, calories, meals, and progress history</li>
+            <li>Live on <a href="https://play.google.com/store/apps/details?id=com.gofitgym" target="_blank" rel="noopener">Google Play</a> and the <a href="https://waqasali-dev1.github.io/GoFit/" target="_blank" rel="noopener">web app</a></li>
+            <li>Sync across devices, works offline, optional Health Connect — no ads, data not sold</li>
+          </ul>
+        </article>
       </div>
     </section>
 
@@ -2161,6 +2206,31 @@
           </div>
           <div class="case-tags">
             <span>Leadership</span><span>Architecture</span><span>Mentoring</span>
+          </div>
+        </article>
+
+        <article class="case-card gofit" data-anim="fade-up">
+          <p class="case-num">Case 04</p>
+          <h3>GoFit — fitness &amp; nutrition app</h3>
+          <p class="case-meta">Own product · Riyadh · Live</p>
+          <div class="case-block">
+            <p class="label">Problem</p>
+            <p>People need a training and nutrition plan that fits their body, schedule, and equipment — without a coach on call.</p>
+          </div>
+          <div class="case-block">
+            <p class="label">Build</p>
+            <p>A web app and Android app: setup quiz, personalized workouts, calorie and meal targets, logging, and progress. Accounts sync; the app also works offline.</p>
+          </div>
+          <div class="case-block">
+            <p class="label">Result</p>
+            <p>Shipped and live. Visitors can open it on the web or install it from Google Play.</p>
+          </div>
+          <div class="case-links">
+            <a href="https://play.google.com/store/apps/details?id=com.gofitgym" target="_blank" rel="noopener">Google Play</a>
+            <a href="https://waqasali-dev1.github.io/GoFit/" target="_blank" rel="noopener">Open the web app</a>
+          </div>
+          <div class="case-tags">
+            <span>Product</span><span>Android</span><span>Web</span>
           </div>
         </article>
       </div>
@@ -2365,7 +2435,7 @@
 
         <div class="contact-links" data-anim="fade-up">
           <a class="btn btn-primary" href="mailto:wa797789@gmail.com">wa797789@gmail.com</a>
-          <a class="btn btn-ghost" href="tel:+966560635147" dir="ltr">+966 56 063 5147</a>
+          <a class="btn btn-ghost" href="https://wa.me/966570142279" target="_blank" rel="noopener" dir="ltr">WhatsApp · +966 57 014 2279</a>
           <a class="btn btn-ghost" href="https://www.linkedin.com/in/waqas-ali-163a3816b/" target="_blank" rel="noopener">LinkedIn Profile</a>
         </div>
 
@@ -2967,6 +3037,7 @@
         {s:'.summary-body p:nth-of-type(1)', en:'An <span class="glow">8-year backend engineer</span> with a track record across fintech, logistics, e-commerce, education security, and government infrastructure — currently the core backend engineer on a national industrial platform for the Saudi Ministry of Industry &amp; Mineral Resources.', ar:'<span class="glow">مهندس باك إند بخبرة ٨ سنوات</span>، بسجل حافل في قطاعات التقنية المالية، والخدمات اللوجستية، والتجارة الإلكترونية، وأمن القطاع التعليمي، والبنية التحتية الحكومية — ويعمل حاليًا كمهندس الباك إند الأساسي على منصة صناعية وطنية لوزارة الصناعة والثروة المعدنية السعودية.'},
         {s:'.summary-body p:nth-of-type(2)', en:'Comfortable owning a system end-to-end: architecture, API integrations, database optimization, deployments, monitoring, and the incident that comes in at 2am. Fluent across <span class="glow">JavaScript, PHP, and Go</span>, with deep experience in Laravel, Node.js, Vue.js, Angular, Magento, and WordPress.', ar:'مرتاح في امتلاك النظام من الألف إلى الياء: التصميم المعماري، وربط واجهات API، وتحسين قواعد البيانات، والنشر، والمراقبة، وحتى البلاغ الطارئ الذي يصل الساعة ٢ فجرًا. يتقن <span class="glow">JavaScript وPHP وGo</span>، ولديه خبرة عميقة في Laravel وNode.js وVue.js وAngular وMagento وWordPress.'},
         {s:'.summary-body p:nth-of-type(3)', en:'Has also led from the front — running 52 engineers across 7 parallel projects as an engineering team lead, owning architecture decisions, mentoring, and delivery.', ar:'كما قاد الفرق من الصفوف الأمامية — بإدارة ٥٢ مهندسًا عبر ٧ مشاريع متوازية بصفته قائدًا هندسيًا، مع مسؤولية القرارات المعمارية والتوجيه والتسليم.'},
+        {s:'.summary-body p:nth-of-type(4)', en:'Ships his own product too: <span class="glow">GoFit</span>, a fitness and nutrition app live on <a href="https://play.google.com/store/apps/details?id=com.gofitgym" target="_blank" rel="noopener">Google Play</a> and on the <a href="https://waqasali-dev1.github.io/GoFit/" target="_blank" rel="noopener">web</a>.', ar:'ويطلق منتجه الخاص أيضًا: <span class="glow">GoFit</span>، تطبيق لياقة وتغذية متاح على <a href="https://play.google.com/store/apps/details?id=com.gofitgym" target="_blank" rel="noopener">Google Play</a> و<a href="https://waqasali-dev1.github.io/GoFit/" target="_blank" rel="noopener">الويب</a>.'},
         {s:'.stat:nth-child(1) span', en:'Years shipping production systems', ar:'سنوات في بناء أنظمة إنتاجية'},
         {s:'.stat:nth-child(2) span', en:'Engineers led across 7 projects', ar:'مهندسًا تمت قيادتهم عبر ٧ مشاريع'},
         {s:'.stat:nth-child(3) span', en:'Industries: gov, fintech, edtech', ar:'قطاعات: حكومي، تقنية مالية، تقنية تعليمية'},
@@ -3002,6 +3073,14 @@
         {s:'.node.live .node-outcomes li:nth-child(2)', en:'Owns architecture, API integrations, DB optimization, deploys, monitoring, and incident response', ar:'يتولى الهيكلة المعمارية، وربط واجهات API، وتحسين قواعد البيانات، والنشر، والمراقبة، والاستجابة للأعطال'},
         {s:'.node.live .node-outcomes li:nth-child(3)', en:'Partners with product, QA, DevOps, and government stakeholders to hit production SLAs', ar:'يتعاون مع فرق المنتج وضمان الجودة وDevOps والجهات الحكومية لتحقيق اتفاقيات مستوى خدمة الإنتاج'},
 
+        {s:'.node.gofit .node-tag', en:'Own product — Live', ar:'منتج شخصي — متاح الآن'},
+        {s:'.node.gofit .node-role', en:'Founder &amp; Engineer', ar:'مؤسس ومهندس'},
+        {s:'.node.gofit .node-period', en:'Riyadh, Saudi Arabia · 2026 – Present', ar:'الرياض، المملكة العربية السعودية · ٢٠٢٦ – حتى الآن'},
+        {s:'.node.gofit .node-desc', en:'Designed and shipped <b>GoFit</b>, a fitness and nutrition app: personalized training plans, calorie and meal targets, and progress tracking. Live on Google Play and as a web app, with account sync, offline use, and optional health-platform data.', ar:'صمّم وأطلق <b>GoFit</b>، تطبيق لياقة وتغذية: خطط تدريب مخصصة، وأهداف سعرات ووجبات، وتتبع للتقدم. متاح على Google Play وكتطبيق ويب، مع مزامنة الحساب والعمل دون اتصال وبيانات صحية اختيارية.'},
+        {s:'.node.gofit .node-outcomes li:nth-child(1)', en:'End-to-end product: quiz → training plan, calories, meals, and progress history', ar:'منتج متكامل: استبيان ← خطة تدريب، سعرات، وجبات، وسجل التقدم'},
+        {s:'.node.gofit .node-outcomes li:nth-child(2)', en:'Live on <a href="https://play.google.com/store/apps/details?id=com.gofitgym" target="_blank" rel="noopener">Google Play</a> and the <a href="https://waqasali-dev1.github.io/GoFit/" target="_blank" rel="noopener">web app</a>', ar:'متاح على <a href="https://play.google.com/store/apps/details?id=com.gofitgym" target="_blank" rel="noopener">Google Play</a> و<a href="https://waqasali-dev1.github.io/GoFit/" target="_blank" rel="noopener">تطبيق الويب</a>'},
+        {s:'.node.gofit .node-outcomes li:nth-child(3)', en:'Sync across devices, works offline, optional Health Connect — no ads, data not sold', ar:'مزامنة بين الأجهزة، يعمل دون اتصال، وHealth Connect اختياري — بلا إعلانات، والبيانات لا تُباع'},
+
         // ---- work ----
         {s:'#work .sheet-tag span:nth-child(2)', en:'Selected work — Problem → build → result', ar:'أعمال مختارة — المشكلة ← الحل ← النتيجة'},
 
@@ -3036,6 +3115,21 @@
         {s:'.case-card:nth-of-type(3) .case-tags span:nth-child(1)', en:'Leadership', ar:'قيادة'},
         {s:'.case-card:nth-of-type(3) .case-tags span:nth-child(2)', en:'Architecture', ar:'هيكلة معمارية'},
         {s:'.case-card:nth-of-type(3) .case-tags span:nth-child(3)', en:'Mentoring', ar:'توجيه'},
+
+        {s:'.case-card.gofit .case-num', en:'Case 04', ar:'الحالة ٠٤'},
+        {s:'.case-card.gofit h3', en:'GoFit — fitness &amp; nutrition app', ar:'GoFit — تطبيق لياقة وتغذية'},
+        {s:'.case-card.gofit .case-meta', en:'Own product · Riyadh · Live', ar:'منتج شخصي · الرياض · متاح الآن'},
+        {s:'.case-card.gofit .case-block:nth-of-type(1) .label', en:'Problem', ar:'المشكلة'},
+        {s:'.case-card.gofit .case-block:nth-of-type(1) p:last-child', en:'People need a training and nutrition plan that fits their body, schedule, and equipment — without a coach on call.', ar:'يحتاج الناس إلى خطة تدريب وتغذية تناسب أجسامهم وجدولهم ومعداتهم — دون مدرب حاضر دائمًا.'},
+        {s:'.case-card.gofit .case-block:nth-of-type(2) .label', en:'Build', ar:'الحل'},
+        {s:'.case-card.gofit .case-block:nth-of-type(2) p:last-child', en:'A web app and Android app: setup quiz, personalized workouts, calorie and meal targets, logging, and progress. Accounts sync; the app also works offline.', ar:'تطبيق ويب وتطبيق أندرويد: استبيان إعداد، تمارين مخصصة، أهداف سعرات ووجبات، وتسجيل وتتبع للتقدم. تتزامن الحسابات، ويعمل التطبيق أيضًا دون اتصال.'},
+        {s:'.case-card.gofit .case-block:nth-of-type(3) .label', en:'Result', ar:'النتيجة'},
+        {s:'.case-card.gofit .case-block:nth-of-type(3) p:last-child', en:'Shipped and live. Visitors can open it on the web or install it from Google Play.', ar:'تم إطلاقه وهو متاح الآن. يمكن للزوار فتحه على الويب أو تثبيته من Google Play.'},
+        {s:'.case-card.gofit .case-links a:nth-child(1)', en:'Google Play', ar:'Google Play'},
+        {s:'.case-card.gofit .case-links a:nth-child(2)', en:'Open the web app', ar:'افتح تطبيق الويب'},
+        {s:'.case-card.gofit .case-tags span:nth-child(1)', en:'Product', ar:'منتج'},
+        {s:'.case-card.gofit .case-tags span:nth-child(2)', en:'Android', ar:'أندرويد'},
+        {s:'.case-card.gofit .case-tags span:nth-child(3)', en:'Web', ar:'ويب'},
 
         // ---- stack ----
         {s:'#stack .sheet-tag span:nth-child(2)', en:'Parts List — Tools of record', ar:'قائمة الأدوات — سجل الأدوات المعتمدة'},
@@ -3090,7 +3184,8 @@
         // ---- contact ----
         {s:'#contact .sheet-tag span:nth-child(2)', en:'Contact — Title block', ar:'التواصل — لوحة البيانات'},
         {s:'.contact-big', en:"Let's build<br>something that stays up.", ar:'لنبنِ<br>شيئًا يبقى صامدًا.'},
-        {s:'.contact-links .btn-ghost:nth-of-type(2)', en:'LinkedIn Profile', ar:'الملف الشخصي على LinkedIn'},
+        {s:'.contact-links .btn-ghost:nth-of-type(2)', en:'WhatsApp · +966 57 014 2279', ar:'واتساب · +966 57 014 2279'},
+        {s:'.contact-links .btn-ghost:nth-of-type(3)', en:'LinkedIn Profile', ar:'الملف الشخصي على LinkedIn'},
         {s:'#contact-form .form-intro', en:'Send a message', ar:'أرسل رسالة'},
         {s:'label[for="contact-name"]', en:'Name', ar:'الاسم'},
         {s:'#contact-name', attr:'placeholder', en:'Your name', ar:'اسمك'},
